@@ -1,1 +1,1 @@
-Welcome to the eris-nlp wiki!
+Dear, Stranger. Welcome to the eris-nlp wiki!
